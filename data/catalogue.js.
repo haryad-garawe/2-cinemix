@@ -1,7 +1,7 @@
 // CINEMIX starter catalogue
 // These are sample entries, not a live movie database.
 
-export const catalogue = [
+window.CINEMIXCatalogue = [
   {
     id: "interstellar",
     title: "Interstellar",
