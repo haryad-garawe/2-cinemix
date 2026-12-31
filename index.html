@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ckb" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090909">
+  <title>CINEMIX — سینەماتۆگرافی تۆ</title>
+  <meta name="description" content="CINEMIX — پلاتفۆرمی کوردی بۆ دۆزینەوە و هەڵسەنگاندنی فیلم و زنجیرەکان.">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="data/catalogue.js" defer></script>
+  <script src="js/storage.js" defer></script>
+  <script src="js/sources.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="CINEMIX">
+      <span class="brand-mark">C</span>
+      <span>CINEMIX</span>
+    </a>
+    <nav class="main-nav" aria-label="ناڤیگەیشن">
+      <a href="#home">سەرەتا</a>
+      <a href="#catalogue">فیلم و زنجیرە</a>
+      <a href="#reviews">هەڵسەنگاندنەکان</a>
+      <a href="#watchlist">لیستی بینین</a>
+    </nav>
+    <button class="profile-button" id="profileButton" type="button">
+      هەژمار
+    </button>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">شوێنی سینەمای کوردی</p>
+        <h1>جیهانی سینەما،<br><span>بە شێوازی تۆ.</span></h1>
+        <p class="hero-description">
+          فیلم و زنجیرەکان بدۆزەرەوە، هەڵسەنگاندنی خۆت بنووسە
+          و ئەو کارانە هەڵبژێرە کە دەتەوێت بیانبینیت.
+        </p>
+        <a href="#catalogue" class="primary-button">دەست پێ بکە</a>
+      </div>
+    </section>
+    <section class="search-section" aria-label="گەڕان">
+      <input
+        id="searchInput"
+        type="search"
+        placeholder="ناوی فیلم یان زنجیرەکە بنووسە..."
+        autocomplete="off"
+      >
+      <select id="typeFilter" aria-label="جۆری ناوەڕۆک">
+        <option value="all">هەمووی</option>
+        <option value="movie">فیلم</option>
+        <option value="series">زنجیرە</option>
+      </select>
+      <select id="subtitleFilter" aria-label="ژێرنووس">
+        <option value="all">هەموو ژێرنووسەکان</option>
+        <option value="yes">ژێرنووسی کوردی هەیە</option>
+        <option value="no">ژێرنووسی کوردی نییە</option>
+      </select>
+    </section>
+    <section class="content-section" id="catalogue">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">کتێبخانەی سینەما</p>
+          <h2>فیلم و زنجیرەکان</h2>
+        </div>
+        <span id="resultCount" class="result-count"></span>
+      </div>
+      <div id="catalogueGrid" class="catalogue-grid">
+        <p class="loading-message">چاوەڕێ بکە...</p>
+      </div>
+      <p id="emptyMessage" class="empty-message" hidden>
+        هیچ ئەنجامێک نەدۆزرایەوە.
+      </p>
+    </section>
+    <section class="content-section" id="reviews">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">بۆچوونی بینەران</p>
+          <h2>دوایین هەڵسەنگاندنەکان</h2>
+        </div>
+      </div>
+      <div id="reviewFeed" class="review-feed">
+        <p class="empty-message">هێشتا هیچ هەڵسەنگاندنێک نییە.</p>
+      </div>
+    </section>
+    <section class="content-section" id="watchlist">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">بۆ داهاتوو</p>
+          <h2>لیستی بینینم</h2>
+        </div>
+      </div>
+      <div id="watchlistGrid" class="catalogue-grid">
+        <p class="empty-message">هێشتا هیچ فیلمێکت زیاد نەکردووە.</p>
+      </div>
+    </section>
+  </main>
+  <dialog id="detailsDialog" class="details-dialog">
+    <button class="dialog-close" id="closeDetails" type="button" aria-label="داخستن">
+      ×
+    </button>
+    <div id="detailsContent"></div>
+  </dialog>
+  <dialog id="profileDialog" class="profile-dialog">
+    <button class="dialog-close" id="closeProfile" type="button" aria-label="داخستن">
+      ×
+    </button>
+    <h2>هەژماری من</h2>
+    <label for="profileName">ناوت بنووسە</label>
+    <input id="profileName" type="text" maxlength="40" placeholder="ناوی تۆ">
+    <button id="saveProfile" class="primary-button" type="button">
+      پاشەکەوتکردن
+    </button>
+  </dialog>
+  <footer class="site-footer">
+    <a class="brand" href="#home">CINEMIX</a>
+    <p>شوێنێک بۆ ئەوانەی خۆشیان دەوێت سینەما ببینن.</p>
+    <p class="footer-note">© 2026 CINEMIX</p>
+  </footer>
+</body>
+</html>
