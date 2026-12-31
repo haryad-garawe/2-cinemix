@@ -479,3 +479,45 @@ main {
     padding: 30px 16px 45px;
   }
 }
+.details-button {
+  width: 100%;
+  margin-top: 12px;
+  padding: 9px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--panel-light);
+  color: var(--text);
+}
+
+.details-button:hover {
+  border-color: var(--accent);
+}
+
+.details-dialog textarea,
+.details-dialog select {
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+  padding: 12px;
+  background: var(--bg);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 9px;
+}
+
+.details-dialog textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+.source-links {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.source-links a {
+  color: var(--accent);
+  font-size: 12px;
+}
