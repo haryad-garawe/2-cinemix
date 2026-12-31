@@ -1,0 +1,93 @@
+// CINEMIX starter catalogue
+// These are sample entries, not a live movie database.
+
+export const catalogue = [
+  {
+    id: "interstellar",
+    title: "Interstellar",
+    year: 2014,
+    type: "movie",
+    genres: ["زانستی خەیاڵی", "دراما"],
+    kurdish: true,
+    tag: "TIME / SPACE",
+    description: "لە داهاتوویەکی نزیکدا، کە ژینگەی زەوی بەرەو لەناوچوون دەچێت، تیمێک لە ڕێگەی گەشتێکی ئاسمانییەوە بەدوای هیوایەکی نوێدا دەگەڕێن.",
+    palette: "linear-gradient(145deg,#7d583f,#263b50 48%,#090d15)"
+  },
+  {
+    id: "parasite",
+    title: "Parasite",
+    year: 2019,
+    type: "movie",
+    genres: ["دراما", "تاوانکاری"],
+    kurdish: true,
+    tag: "CLASS DIVIDE",
+    description: "دوو خێزان لە دوو جیهانی جیاوازدا دەژین؛ بەڵام پەیوەندییەکی چاوەڕواننەکراو سنووری نێوانیان تێکدەدات.",
+    palette: "linear-gradient(145deg,#758b78,#293e3b 48%,#11151b)"
+  },
+  {
+    id: "dune-part-two",
+    title: "Dune: Part Two",
+    year: 2024,
+    type: "movie",
+    genres: ["زانستی خەیاڵی", "سەرکێشی"],
+    kurdish: true,
+    tag: "DESERT POWER",
+    description: "پاڵەوانەکە لەگەڵ فریمانەکان یەکدەگرێت و ڕووبەڕووی چارەنووسێک دەبێتەوە کە دەتوانێت داهاتووی جیهان بگۆڕێت.",
+    palette: "linear-gradient(145deg,#c28b51,#6b432f 45%,#15151a)"
+  },
+  {
+    id: "the-dark-knight",
+    title: "The Dark Knight",
+    year: 2008,
+    type: "movie",
+    genres: ["ئاکشن", "تاوانکاری"],
+    kurdish: true,
+    tag: "GOTHAM",
+    description: "باتمان هەوڵ دەدات شارەکە لە دەستی تاوانبارێکی نەناسراو بپارێزێت، کە هەموو شتێک دەخاتە مەترسییەوە.",
+    palette: "linear-gradient(145deg,#59616b,#222b35 45%,#080b10)"
+  },
+  {
+    id: "good-will-hunting",
+    title: "Good Will Hunting",
+    year: 1997,
+    type: "movie",
+    genres: ["دراما"],
+    kurdish: false,
+    tag: "FIND YOURSELF",
+    description: "لاوێکی خاوەن توانایەکی زۆر، لە ڕێگەی پەیوەندییەکی نوێوە دەست بە ناسینی خۆی و ڕابردووی دەکات.",
+    palette: "linear-gradient(145deg,#8c795c,#3d4b4b 55%,#11151a)"
+  },
+  {
+    id: "shutter-island",
+    title: "Shutter Island",
+    year: 2010,
+    type: "movie",
+    genres: ["نهێنی", "تریلەر"],
+    kurdish: true,
+    tag: "NOTHING IS WHAT IT SEEMS",
+    description: "دوو پشکنەر بۆ لێکۆڵینەوەی ونبوونی نەخۆشێک دەچنە نەخۆشخانەیەکی دوورەدەست؛ بەڵام ڕاستییەکان ئاسان نین.",
+    palette: "linear-gradient(145deg,#607c85,#29313d 50%,#0b1017)"
+  },
+  {
+    id: "breaking-bad",
+    title: "Breaking Bad",
+    year: 2008,
+    type: "series",
+    genres: ["دراما", "تاوانکاری"],
+    kurdish: true,
+    tag: "TRANSFORMATION",
+    description: "مامۆستایەکی کیمیا کە تووشی نەخۆشییەکی سەخت دەبێت، بڕیارێک دەدات کە ژیانی خۆی و خێزانەکەی دەگۆڕێت.",
+    palette: "linear-gradient(145deg,#c4a35c,#52634b 48%,#141b1d)"
+  },
+  {
+    id: "dark",
+    title: "Dark",
+    year: 2017,
+    type: "series",
+    genres: ["نهێنی", "زانستی خەیاڵی"],
+    kurdish: true,
+    tag: "TIME IS A LOOP",
+    description: "ونبوونی منداڵێک چوار خێزان دەخاتە ناو نهێنییەکی ئاڵۆزەوە کە پەیوەندی بە کات و نەوەکانەوە هەیە.",
+    palette: "linear-gradient(145deg,#6b756a,#29343b 48%,#0b0e13)"
+  }
+];
